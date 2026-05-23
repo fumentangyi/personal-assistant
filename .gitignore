@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.sqlite3
+data/
+test_cn
+test_debug
+test_final
+test_v2_final
+test_v2_fresh/
+test_v2_memory/
+memory.json
